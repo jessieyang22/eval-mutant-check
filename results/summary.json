@@ -1,0 +1,18 @@
+{
+ "tasks": 164,
+ "mutants": 2038,
+ "mutants_accepted": 256,
+ "pct_accepted": 12.6,
+ "accepted_wrong": 86,
+ "accepted_timeout": 20,
+ "accepted_crash": 0,
+ "accepted_survive_plus": 150,
+ "pct_accepted_wrong": 33.6,
+ "tasks_with_accepted_mutant": 63,
+ "tasks_with_accepted_wrong": 35,
+ "pct_tasks_with_accepted_wrong": 21.3,
+ "orig_canonical_disagree_tasks": 16,
+ "orig_canonical_timeout_tasks": 4,
+ "asserts_added": 47,
+ "killed_after": 86
+}
